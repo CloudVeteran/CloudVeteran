@@ -8,10 +8,10 @@ U.S. Army veteran (1LT, 2011–2015) building in **GRC engineering and cloud sec
 
 ## Featured projects
 
+- **[Compliance as Code Lab](https://github.com/CloudVeteran/compliance-as-code-lab)**: a mini ATO-style home lab package with Windows Server 2025 domain controller STIG CAT I evidence (Open fell from 12 to 3, score 89%), a POA&M draft, and a NIST SP 800-53 Rev 5 control map.
 - **[trust-center-lite](https://github.com/CloudVeteran/trust-center-lite)**: a lightweight trust center with a NIST 800-53 control map, a Chainguard base image, an SBOM, and cosign-signed builds in GitHub Actions.
 - **[Multi-Account AWS Landing Zone](https://github.com/CloudVeteran/Multi-Account-AWS-Landing-Zone-with-Enterprise-Guardrails)**: a Terraform design for AWS Organizations with SCP guardrails.
 - **[AWS Zero Trust Terraform](https://github.com/CloudVeteran/AWS-Zero-Trust-Terraform)**: a zero trust network pattern on AWS using Verified Access and Network Firewall.
-- **[Compliance as Code Lab](https://github.com/CloudVeteran/compliance-as-code-lab)**: a mini ATO-style home lab package with Windows Server 2025 domain controller STIG CAT I evidence (Open fell from 12 to 3, score 89%), a POA&M draft, and a NIST SP 800-53 Rev 5 control map.
 
 **In progress:** Ubuntu member server hardening in the compliance as code lab, and the January 2027 RMF write-up of that lab (planned: system description and boundary, FIPS 199 categorization, SSP, assessment plan, SAR, POA&M, ConMon plan).
 
